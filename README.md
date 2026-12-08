@@ -9,7 +9,7 @@ A Google Colab notebook for preparing Thai election document images for OCR and 
 3. Detect and remove long scan-line artifacts with OpenCV inpainting.
 4. Load a submission template, identify frequently occurring party names, and normalize Thai vote numerals for downstream extraction.
 
-The notebook is named `600805_Thai_Election_OCR_Kaggle_Competition.ipynb`. It is designed for a Colab environment and uses Google Drive paths.
+The notebook is named `election_ocr.ipynb`. It is designed for a Colab environment and uses Google Drive paths.
 
 ## Requirements
 
@@ -35,3 +35,4 @@ Upload or open the notebook in Google Colab, review the input paths and credenti
 ## Data and privacy
 
 Competition images, templates, credentials, and generated outputs are not included in this repository. Do not commit private data or service credentials.
+
